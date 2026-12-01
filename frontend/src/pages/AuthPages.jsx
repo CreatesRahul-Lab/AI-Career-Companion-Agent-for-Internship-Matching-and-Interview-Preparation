@@ -9,9 +9,9 @@ export function LandingPage() {
   return (
     <div className="landing-page landing-v2">
       <nav className="landing-nav" aria-label="Main navigation">
-        <Link to="/" className="landing-logo-link" aria-label="Career Companion home">
+        <Link to="/" className="landing-logo-link" aria-label="Career Sync home">
           <span className="landing-logo-mark" aria-hidden="true">A</span>
-          <span className="landing-brand-name">Career Companion</span>
+          <span className="landing-brand-name">Career Sync</span>
         </Link>
 
         <div className="landing-nav-center">
@@ -229,7 +229,7 @@ export function LandingPage() {
           <div>
             <Link to="/" className="landing-footer-brand">
               <span className="landing-logo-mark" aria-hidden="true">A</span>
-              <span>Career Companion</span>
+              <span>Career Sync</span>
             </Link>
             <p>Find internships, strengthen your resume, and prepare for what comes next.</p>
           </div>
@@ -241,7 +241,7 @@ export function LandingPage() {
           </nav>
         </div>
         <div className="landing-footer-bottom">
-          <span>© 2026 Career Companion</span>
+          <span>© 2026 Career Sync</span>
           <span>Made for students building their next chapter.</span>
         </div>
       </footer>
@@ -336,7 +336,7 @@ export function Login() {
         <div className="hero-pane-glow"></div>
         <div className="hero-pane-content">
           <Link to="/" className="hero-brand-link">
-            <div className="hero-brand-badge">Career Companion</div>
+            <div className="hero-brand-badge">Career Sync</div>
           </Link>
 
           <h1 className="hero-pane-title">
@@ -591,7 +591,7 @@ export function Register() {
         <div className="hero-pane-glow"></div>
         <div className="hero-pane-content">
           <Link to="/" className="hero-brand-link">
-            <div className="hero-brand-badge">Career Companion</div>
+            <div className="hero-brand-badge">Career Sync</div>
           </Link>
 
           <h1 className="hero-pane-title">
@@ -893,7 +893,7 @@ export function ForgotPassword() {
         <div className="hero-pane-glow"></div>
         <div className="hero-pane-content">
           <Link to="/" className="hero-brand-link">
-            <div className="hero-brand-badge">Career Companion</div>
+            <div className="hero-brand-badge">Career Sync</div>
           </Link>
           <h1 className="hero-pane-title">
             6-Digit Code <span>Reset</span>.
@@ -1213,13 +1213,13 @@ export function ResetPassword() {
         <div className="hero-pane-glow"></div>
         <div className="hero-pane-content">
           <Link to="/" className="hero-brand-link">
-            <div className="hero-brand-badge">Career Companion</div>
+            <div className="hero-brand-badge">Career Sync</div>
           </Link>
           <h1 className="hero-pane-title">
             Choose a New <span>Password</span>.
           </h1>
           <p className="hero-pane-desc">
-            Keep your account secure with enterprise-grade password criteria. Your new password will grant access to your Career Companion workspace.
+            Keep your account secure with enterprise-grade password criteria. Your new password will grant access to your Career Sync workspace.
           </p>
         </div>
       </div>

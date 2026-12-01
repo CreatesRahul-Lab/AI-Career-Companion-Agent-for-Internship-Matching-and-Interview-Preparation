@@ -1,5 +1,5 @@
-export const AUTH_SESSION_CHANGED_EVENT = "career-companion:auth-session-changed";
-export const AUTH_SESSION_EXPIRED_EVENT = "career-companion:auth-session-expired";
+export const AUTH_SESSION_CHANGED_EVENT = "career-sync:auth-session-changed";
+export const AUTH_SESSION_EXPIRED_EVENT = "career-sync:auth-session-expired";
 
 const userStorageKeys = {
   id: "user_id",

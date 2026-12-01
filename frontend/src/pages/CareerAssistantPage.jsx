@@ -131,10 +131,10 @@ export default function CareerAssistantPage() {
       {
         role: "assistant",
         content:
-          "👋 **Hi! I'm your AI Career Companion.**\n\nI provide **minimal, direct, and focused** career answers grounded in your resume. Ask me about roles, interview preparation, technical concepts, or upload a document for Q&A.",
+          "👋 **Hi! I'm Career Sync AI.**\n\nI provide **minimal, direct, and focused** career answers grounded in your resume. Ask me about roles, interview preparation, technical concepts, or upload a document for Q&A.",
         nlp_insights: {
           intent: "WELCOME_GUIDANCE",
-          intent_display: "🤖 AI Career Companion Session Active",
+          intent_display: "🤖 Career Sync AI Session Active",
           confidence: 0.99,
           tone: "Encouraging & Expert",
           sentiment: "Positive",
@@ -388,7 +388,7 @@ export default function CareerAssistantPage() {
     const separator = "=".repeat(64);
     const header = [
       separator,
-      "CAREER COMPANION — TRANSCRIPT",
+      "CAREER SYNC — TRANSCRIPT",
       `Candidate:   ${resumeComponents.filename || "Candidate"}`,
       `Target Role: ${resumeComponents.targetRole}`,
       `Date:        ${new Date().toLocaleString()}`,
@@ -399,7 +399,7 @@ export default function CareerAssistantPage() {
 
     const body = messages
       .map((m, idx) => {
-        const speaker = m.role === "user" ? "🧑 Candidate (You)" : "🤖 Career Companion";
+        const speaker = m.role === "user" ? "🧑 Candidate (You)" : "🤖 Career Sync AI";
         return `[${idx + 1}] ${speaker}:\n${m.content.trim()}\n`;
       })
       .join("\n" + "-".repeat(44) + "\n\n");
@@ -435,7 +435,7 @@ export default function CareerAssistantPage() {
       const imgData = canvas.toDataURL("image/png");
       const link = document.createElement("a");
       link.href = imgData;
-      link.download = `Career_Companion_Chat_${new Date().toISOString().slice(0, 10)}.png`;
+      link.download = `Career_Sync_Chat_${new Date().toISOString().slice(0, 10)}.png`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -479,7 +479,7 @@ export default function CareerAssistantPage() {
       const url = window.URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
-      link.download = `Career_Companion_Transcript_${new Date().toISOString().slice(0, 10)}.${format}`;
+      link.download = `Career_Sync_Transcript_${new Date().toISOString().slice(0, 10)}.${format}`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -657,7 +657,7 @@ export default function CareerAssistantPage() {
         ...updatedMessages,
         {
           role: "assistant",
-          content: "I encountered an error connecting to the AI career companion agent. Please verify the backend is running."
+          content: "I encountered an error connecting to Career Sync AI. Please verify the backend is running."
         }
       ]);
     } finally {
@@ -683,7 +683,7 @@ export default function CareerAssistantPage() {
 
   return (
     <Layout
-      title="AI Career Companion"
+      title="Career Sync AI"
       subtitle="Career guidance and interview preparation grounded in your extracted resume data"
     >
       {/* View Switcher Navigation Tabs */}
@@ -1394,7 +1394,7 @@ export default function CareerAssistantPage() {
               <div className="mentor-avatar-badge">🤖</div>
               <div>
                 <div className="chat-title-row">
-                  <strong>Career Companion</strong>
+                  <strong>Career Sync</strong>
                   <span className="nlp-live-pill">NLP & Resume Grounded</span>
                   {isSpeaking && <span className="mentor-speaking-pill">🔊 Speaking...</span>}
                   {isListening && <span className="mic-active-pill">🎙️ Listening...</span>}

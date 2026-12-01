@@ -168,7 +168,7 @@ export default function Layout({ children }) {
         <header className="topbar app-topbar">
           <Link to="/dashboard" className="app-brand" onClick={closeMobileNav}>
             <span className="app-brand-mark" aria-hidden="true">C</span>
-            <span>Career<br />Companion</span>
+            <span>Career<br />Sync</span>
           </Link>
 
           <nav
@@ -348,10 +348,10 @@ export default function Layout({ children }) {
           <div className="app-footer-content">
             <div className="app-footer-left">
               <span className="app-footer-logo">
-                Career <span>Companion</span>
+                Career <span>Sync</span>
               </span>
               <span className="footer-dot">•</span>
-              <span className="app-footer-copy">© 2026 Career Companion.</span>
+              <span className="app-footer-copy">© 2026 Career Sync.</span>
             </div>
 
             <div className="app-footer-center">
@@ -366,7 +366,7 @@ export default function Layout({ children }) {
               <Link to="/skill-gap">Skill Gap</Link>
               <Link to="/customizer">CV Generator</Link>
               <Link to="/interview-prep">Interview Prep</Link>
-              <Link to="/career-assistant">AI Career Companion</Link>
+              <Link to="/career-assistant">Career Sync AI</Link>
             </div>
           </div>
         </footer>

@@ -693,7 +693,7 @@ def _sanitize_text_response(text: str) -> str:
 
 
 def chat_career_assistant(messages: List[Dict[str, str]], student_context: Optional[Dict[str, Any]] = None) -> str:
-    """Conversational AI Career Companion Agent for Internship Matching and Interview Preparation."""
+    """Conversational Career Sync AI for Internship Matching and Interview Preparation."""
     ctx_info = ""
     if student_context:
         # 1. Base profile details
@@ -802,7 +802,7 @@ Note: The candidate uploaded this document (PDF/DOCX). Use this extracted conten
     mode = (student_context or {}).get("mode", "minimal")
 
     if mode == "minimal":
-        system_prompt = f"""You are the AI Career Companion Agent on the TalentSprint AI platform.
+        system_prompt = f"""You are Career Sync AI on the TalentSprint AI platform.
 Provide MINIMAL, DIRECT, and HIGH-IMPACT career guidance. Answer ONLY what the user asks.
 
 {ctx_info}
@@ -830,7 +830,7 @@ CRITICAL RULES FOR MINIMAL & DIRECT RESPONSES:
         max_tokens = 700
         temperature = 0.2
     else:
-        system_prompt = f"""You are the AI Career Companion Agent on the TalentSprint AI platform.
+        system_prompt = f"""You are Career Sync AI on the TalentSprint AI platform.
 Provide structured, comprehensive career guidance for internship matching and interview preparation.
 
 {ctx_info}
@@ -875,7 +875,7 @@ def generate_role_recommendations(resume_data: Dict[str, Any]) -> Dict[str, Any]
     education = resume_data.get("education") or []
 
     prompt = f"""
-You are an expert AI Career Companion. Analyze this candidate's extracted resume data and recommend the top 3-4 suitable internship/job roles.
+You are Career Sync AI. Analyze this candidate's extracted resume data and recommend the top 3-4 suitable internship/job roles.
 
 CANDIDATE EXTRACTED RESUME DATA:
 - Technical Skills: {tech_skills}

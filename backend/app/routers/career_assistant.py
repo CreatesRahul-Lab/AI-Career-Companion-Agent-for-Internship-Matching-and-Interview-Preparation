@@ -31,7 +31,7 @@ from app.services.nlp_service import analyze_user_query, analyze_document_nlp, r
 
 router = APIRouter(
     prefix="/api/assistant",
-    tags=["AI Career Companion Agent for Internship Matching and Interview Preparation"]
+    tags=["Career Sync AI for Internship Matching and Interview Preparation"]
 )
 
 
@@ -170,7 +170,7 @@ def chat_with_career_assistant(
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db)
 ):
-    """Chat with the AI Career Companion Agent grounded in candidate's extracted resume data."""
+    """Chat with Career Sync AI grounded in the candidate's extracted resume data."""
     if not payload.messages:
         raise HTTPException(status_code=400, detail="Messages array cannot be empty")
 

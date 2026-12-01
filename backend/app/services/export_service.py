@@ -98,7 +98,7 @@ def generate_conversation_docx(
 
     # 1. Document Title
     title_p = doc.add_paragraph()
-    title_run = title_p.add_run("TalentSprint AI — Career Companion Transcript")
+    title_run = title_p.add_run("TalentSprint AI — Career Sync Transcript")
     title_run.font.name = "Calibri"
     title_run.font.size = Pt(20)
     title_run.font.bold = True
@@ -160,7 +160,7 @@ def generate_conversation_docx(
             role_badge.font.bold = True
             role_badge.font.color.rgb = RGBColor(2, 132, 199)  # Sky Blue
         else:
-            role_badge = role_p.add_run(f"[{idx}] 🤖 AI Career Companion Agent")
+            role_badge = role_p.add_run(f"[{idx}] 🤖 Career Sync AI")
             role_badge.font.name = "Calibri"
             role_badge.font.size = Pt(11.5)
             role_badge.font.bold = True
@@ -317,7 +317,7 @@ def generate_conversation_pdf(
     story = []
 
     # Title & Subtitle
-    story.append(Paragraph("TalentSprint AI — Career Companion Transcript", title_style))
+    story.append(Paragraph("TalentSprint AI — Career Sync Transcript", title_style))
     story.append(Paragraph("AI-Powered Preparation Agent for Internship Matching & Interview Preparation", sub_style))
 
     # Metadata Table
@@ -354,7 +354,7 @@ def generate_conversation_pdf(
         if is_user:
             msg_flowables.append(Paragraph(f"[{idx}] 🧑 Candidate (You):", user_hdr_style))
         else:
-            msg_flowables.append(Paragraph(f"[{idx}] 🤖 AI Career Companion Agent:", ai_hdr_style))
+            msg_flowables.append(Paragraph(f"[{idx}] 🤖 Career Sync AI:", ai_hdr_style))
 
         formatted_paras = _format_markdown_for_reportlab(content)
         for p_text in formatted_paras:
@@ -385,7 +385,7 @@ def generate_conversation_markdown(
         date_str = datetime.now().strftime("%B %d, %Y at %I:%M %p")
 
     lines = [
-        f"# TalentSprint AI — Career Companion Transcript",
+        f"# TalentSprint AI — Career Sync Transcript",
         f"",
         f"- **Candidate:** {candidate_name}",
         f"- **Target Role:** {target_role}",
@@ -402,7 +402,7 @@ def generate_conversation_markdown(
         if role == "user":
             lines.append(f"### [{idx}] 🧑 Candidate")
         else:
-            lines.append(f"### [{idx}] 🤖 AI Career Companion Agent")
+            lines.append(f"### [{idx}] 🤖 Career Sync AI")
         lines.append("")
         lines.append(content)
         lines.append("")
@@ -425,7 +425,7 @@ def generate_conversation_text(
     separator = "=" * 64
     lines = [
         separator,
-        "TALENTSPRINT AI — CAREER COMPANION TRANSCRIPT",
+        "TALENTSPRINT AI — CAREER SYNC TRANSCRIPT",
         f"Candidate:   {candidate_name}",
         f"Target Role: {target_role}",
         f"Date:        {date_str}",
@@ -437,7 +437,7 @@ def generate_conversation_text(
     for idx, m in enumerate(messages, 1):
         role = m.get("role", "user")
         content = _clean_markdown_for_text(m.get("content", ""))
-        speaker = "🧑 Candidate" if role == "user" else "🤖 AI Career Companion Agent"
+        speaker = "🧑 Candidate" if role == "user" else "🤖 Career Sync AI"
         lines.append(f"[{idx}] {speaker}:")
         lines.append(content)
         lines.append("")

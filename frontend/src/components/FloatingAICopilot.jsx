@@ -404,7 +404,7 @@ export default function FloatingAICopilot() {
             <div className="floating-ai-title-wrap">
               <div className="floating-ai-avatar">⚡</div>
               <div>
-                <h4 className="floating-ai-title">Career Companion</h4>
+                <h4 className="floating-ai-title">Career Sync</h4>
                 <div className="floating-ai-status">
                   <span className="live-dot-pulse"></span>
                   <span>Career guidance, whenever you need it</span>

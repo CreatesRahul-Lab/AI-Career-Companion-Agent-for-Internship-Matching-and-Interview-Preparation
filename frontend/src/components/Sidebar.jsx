@@ -175,7 +175,7 @@ export default function Sidebar({ isOpen, onClose }) {
     },
     {
       path: "/career-assistant",
-      label: "AI Career Companion",
+      label: "Career Sync AI",
       color: "#ed7c3a",
       icon: <IconAIMentor />,
     },
@@ -193,7 +193,7 @@ export default function Sidebar({ isOpen, onClose }) {
           <div className="brand-logo-wrap">
             <div className="brand-emblem">⚡</div>
             <div className="logo" style={{ fontSize: "16px" }}>
-              Career Companion
+              Career Sync
             </div>
           </div>
           {onClose && (

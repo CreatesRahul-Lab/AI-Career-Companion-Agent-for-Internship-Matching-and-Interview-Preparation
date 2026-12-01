@@ -539,9 +539,9 @@ export default function ResumeParserPage() {
                   color: "#ffffff",
                   boxShadow: "0 2px 8px rgba(237, 124, 58, 0.3)"
                 }}
-                title="Launch AI Career Companion for personalized role recommendation & interview prep"
+                title="Launch Career Sync AI for personalized role recommendation & interview prep"
               >
-                🤖 AI Career Companion (Role Match & Interview Prep) →
+                🤖 Career Sync AI (Role Match & Interview Prep) →
               </Link>
             </>
           )}
